@@ -1,12 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Sumando</title>
-</head>
-<body>
+
+@extends('/plantilla')
+
+@section('content')
     <h1>Dame dos números y elige una operación</h1>
     <!-- las líneas que empiezan por @ son directivas blade -->
     <form action="/suma" method="POST">
@@ -26,5 +21,4 @@
     @if(isset($resul))
         <h3>Resultado de {{$oper}}: {{$resul}}</h3>
     @endif
-</body>
-</html>
+@endsection
